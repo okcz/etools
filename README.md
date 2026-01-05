@@ -295,9 +295,9 @@ kaka/
 - `plugin_get_health`: 获取插件健康状态
 - `plugin_check_health`: 检查插件健康状态
 - `plugin_get_usage_stats`: 获取使用统计
-- `plugin_bulk_enable`: 批量启用插件
-- `plugin_bulk_disable`: 批量禁用插件
-- `plugin_bulk_uninstall`: 批量卸载插件
+- `bulk_enable_plugins`: 批量启用插件
+- `bulk_disable_plugins`: 批量禁用插件
+- `bulk_uninstall_plugins`: 批量卸载插件
 - `plugin_update_config`: 更新插件配置
 - `plugin_grant_permission`: 授予权限
 - `plugin_revoke_permission`: 撤销权限
@@ -320,16 +320,6 @@ interface Plugin {
   enabled: boolean;
 }
 ```
-
-### 插件 API
-
-插件可以访问以下 Tauri 命令：
-
-- `plugin_list`: 列出已安装插件
-- `plugin_install`: 安装新插件
-- `plugin_enable`: 启用插件
-- `plugin_disable`: 禁用插件
-- `plugin_uninstall`: 卸载插件
 
 ## 常见问题
 
