@@ -66,13 +66,6 @@ playwright/.cache/
 *.sw?
 *.swo
 *~
-.DS_Store
-.DS_Store?
-._*
-.Spotlight-V100
-.Trashes
-ehthumbs.db
-Thumbs.db
 *.sublime-project
 *.sublime-workspace
 
@@ -87,6 +80,14 @@ Thumbs.db
 ehthumbs.db
 Thumbs.db
 Desktop.ini
+
+# =============================================================================
+# Temporary debug/test files
+# =============================================================================
+comprehensive_test.mjs
+test_*.mjs
+DEBUG_*.md
+debug.log
 
 # =============================================================================
 # Rust/Cargo
@@ -108,11 +109,6 @@ Cargo.lock
 tmp/
 temp/
 *.tgz
-
-# Local development files
-comprehensive_test.mjs
-test_*.mjs
-DEBUG_SETTINGS.md
 
 # =============================================================================
 # Build artifacts (additional)
